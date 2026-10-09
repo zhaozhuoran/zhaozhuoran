@@ -1,61 +1,42 @@
-### Hello I am Zhuoran 👋💖
+### Hello, I'm Zhuoran! 👋💖
 
-✨ Fight For All That Is Beautiful In The World  
-<!--
-🌸 この世界のすべての美しいもののために戦う
--->
+High school student & developer, building things with curiosity and love.
 
----
+🩵 Interested in Computer Science, AI, and creative development.  
+🌸 Loves cats, pastel aesthetics, anime, and games.  
+📩 [Contact Me](mailto:zhaozhuoran@yearcakes.com)
 
-### 💻 About Me
-- A high school student & coding enthusiast  
-- Loves cute cats, pastel colors, games, anime 🩵💖  
-- Always exploring new ideas and languages 🌟  
-- 📩 Contact: [zhaozhuoran@yearcakes.com](mailto:zhaozhuoran@yearcakes.com)
+> ✨ Fight For All That Is Beautiful In The World.
 
 ---
 
-### 🐱 Languages
+### 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Frameworks**  
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Cloud & Infrastructure**  
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Durable Objects](https://img.shields.io/badge/Durable_Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+### 🤖 Vibe Usage
+
+[![VibeUsage](https://vibecafe.ai/@zhaozhuoran/badge)](https://vibecafe.ai/@zhaozhuoran?ref=badge)
 
 ---
 
-### 🎨 Tools & IDEs
-
-💻 ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)  
-🎨 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)  
-🕹 ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white)  
-🖥 ![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-5C2D91?style=flat-square&logo=visual-studio&logoColor=white)
-
----
-
-### ✨ Interests & Hobbies
-
-- 🐱 Cute cats & pastel aesthetics  
-- 🎮 Games: *It Takes Two*, *Honkai: Star Rail*, *Zenless Zone Zero*, *Arknights: Endfield*
-- 🎨 Anime, 2D art, and cozy designs  
-- 📖 Reading & learning new skills
-
----
-
-### 🌸 Motto
-
-> Fight For All That Is Beautiful In The World  💖
-
-<!--
-> この世界のすべての美しいもののために戦う  🌸
--->
-
-<!--
----
-
-### 📊 GitHub Stats
-
-![yearcakes GitHub Stats](https://github-readme-stats.vercel.app/api?username=zhaozhuoran&show_icons=true&hide_border=true&hide_rank=true&theme=blue-purple)
--->
+*Building with love for everything beautiful in the world. ♡*
