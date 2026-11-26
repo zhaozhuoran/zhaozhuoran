@@ -39,4 +39,4 @@ High school student & developer, building things with curiosity and love.
 
 ---
 
-*Building with love for everything beautiful in the world. ♡*
+*Fight For All That Is Beautiful In The World.*
